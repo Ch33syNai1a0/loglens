@@ -1,0 +1,12 @@
+{
+  "name": "loglens",
+  "version": "0.1.0",
+  "description": "AI-powered log file analyzer. Find errors, patterns, and anomalies in your logs.",
+  "main": "src/cli.js",
+  "bin": { "loglens": "./src/cli.js" },
+  "scripts": { "start": "node src/cli.js" },
+  "keywords": ["ai", "log-analysis", "devops", "cli", "developer-tools"],
+  "author": "Ch33syNai1a0",
+  "license": "MIT",
+  "engines": { "node": ">=16.0.0" }
+}
